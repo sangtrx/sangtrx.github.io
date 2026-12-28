@@ -40,7 +40,11 @@ The portfolio should prove engineering depth without becoming an implementation 
 - transient release identifiers, internal branch names, or operator procedures;
 - unsupported performance, scale, production, or profitability claims.
 
-## Stack
+## Engineering profile
+
+Sang's technical scope includes model training and adaptation, inference, AI agents and evaluation, data engineering and MLOps, real-time media, backend/product development, infrastructure and technical leadership. Independent coding-agent practice includes bounded delegation, isolated changes, independent review and revision-bound verification. The public case studies distinguish project-specific production ownership from broader hands-on experience.
+
+## Website stack
 
 - Astro static output
 - TypeScript / Astro
