@@ -30,7 +30,7 @@ const jsonLd = [
     url: canonical,
     description: `Résumé for Sang Truong (${publicIdentity.handle}), senior AI engineer building applied AI systems in ${publicIdentity.location}.`,
     inLanguage: 'en',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-29',
     isPartOf: { '@id': websiteId(root) },
     mainEntity: { '@id': personId(root) },
     about: { '@id': personId(root) },
@@ -167,6 +167,7 @@ const jsonLd = [
 
     <section class="resume-block">
       <h2>Technical skills</h2>
+      <p class="muted">Selected production, research and hands-on technologies. Specific deployment and ownership claims are documented in the project and experience sections.</p>
       <div class="skill-grid resume-skill-grid">{skillGroups.map((group) => <article><h3>{group.title}</h3><p>{group.items.join(' · ')}</p></article>)}</div>
     </section>
 

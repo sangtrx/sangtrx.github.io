@@ -40,6 +40,11 @@ export const publicIdentity = {
     'Backend engineering',
     'Distributed AI systems',
     'MLOps',
+    'Model fine-tuning and LoRA',
+    'Quantization and local model serving',
+    'Data engineering',
+    'Kubernetes and infrastructure as code',
+    'Agent-assisted software engineering',
     'Cloud and on-premise deployment',
   ],
 } as const;

@@ -19,6 +19,11 @@ Canonical human-readable HTML pages are the authoritative public content. The po
 - Quantitative Research / Trading Systems: point-in-time evidence, reproducible evaluation, causal research discipline, shared research/runtime semantics, durable operational state, and guarded execution/public-verification boundaries.
 - Research / Multimodal & Temporal ML: peer-reviewed work across temporal video understanding, vision-language learning, medical time-series representation learning, and industrial computer vision.
 
+## Cross-cutting engineering practice
+- Model engineering: fine-tuning and LoRA, quantization, local inference and model serving; production project scope is described in the case studies.
+- Data and platform engineering: Spark/Iceberg, AWS Glue/SageMaker, typed APIs, persistent state, TypeScript/React, containerized deployment and recovery. Broader hands-on practice includes Kubernetes/AKS, Terraform, streaming and lakehouse tools; not a claim of production ownership across every platform.
+- Independent agent-assisted software engineering: task decomposition, bounded delegation, isolated changes, independent review, exact-revision tests and real model-output evaluation.
+
 ## Current profile
 - Head of Artificial Intelligence at EPIC TECHNOLOGY — Jun 2025 to Present.
 - AI Tech Lead at A9 IOT — part-time / consulting — Jun 2024 to Present.
