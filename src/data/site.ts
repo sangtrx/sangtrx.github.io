@@ -3,7 +3,7 @@ export const profile = {
   title: 'Senior AI Engineer · Applied AI Systems',
   eyebrow: 'AI Systems · Computer Vision · Quantitative ML · Research',
   intro:
-    'I lead AI engineering at EPIC TECHNOLOGY, manage five direct reports and remain hands-on with architecture and implementation. I have built consumer-lending credit-risk ML on AWS, hospital clinical AI, production multi-camera video, single-line manufacturing inspection and an internal meeting assistant for international sales and technical presales. Previously I built the core LangGraph orchestration at FPT Software; research and independent quant work continue to shape how I validate systems.',
+    'I lead AI engineering at EPIC TECHNOLOGY and manage five direct reports while staying hands-on across architecture, code, model and data pipelines, evaluation, and production delivery. My work includes credit-risk ML on AWS, hospital decision support, production video, edge inspection, education AI and real-time speech applications. Previously I built core enterprise agent orchestration at FPT Software. I also conduct quantitative research and develop agent-assisted engineering workflows independently.',
   email: 'tqsang97@gmail.com',
   github: 'https://github.com/sangtrx',
   linkedin: 'https://linkedin.com/in/tqsang',
@@ -25,7 +25,7 @@ export const ownership = [
   },
   {
     title: 'AI, tools & knowledge',
-    detail: 'Design model, retrieval, tool, memory, and human-review paths without letting probabilistic output silently become system truth.',
+    detail: 'Design model, retrieval, tool, context and human-review paths; evaluate actual outputs and keep probabilistic behavior separate from authoritative state.',
   },
   {
     title: 'Backend & product',
@@ -37,11 +37,15 @@ export const ownership = [
   },
   {
     title: 'Cloud, edge & deployment',
-    detail: 'Carry systems through Docker/Linux, cloud or on-prem delivery, GPU/edge constraints, monitoring, recovery, and handoff.',
+    detail: 'Carry systems through cloud or on-prem delivery, containerized services, GPU/edge constraints, monitoring, recovery, and handoff; keep acceptance tied to the deployed environment.',
   },
   {
     title: 'Research to production',
     detail: 'Preserve causality, provenance, reproducibility, and experimental assumptions while turning research into usable systems.',
+  },
+  {
+    title: 'Technical leadership & agent-assisted delivery',
+    detail: 'Define acceptance criteria, delegate bounded implementation and review, isolate conflicting changes, and verify the exact revision and real behavior before release. Keep engineering accountability with the owner, not the agent.',
   },
 ];
 
@@ -57,7 +61,7 @@ export const capabilityDomains = [
       'Built an internal sales/presales meeting assistant with live speech context, project-document retrieval, answer suggestions and structured follow-up material',
       'Multilingual speech and real-time interaction across API, worker, and browser-facing paths',
     ],
-    stack: 'Python · FastAPI · LangGraph/LangChain · Azure OpenAI · Qdrant/Milvus/pgvector · PostgreSQL · Playwright · Celery/RabbitMQ/Redis',
+    stack: 'Python · FastAPI · LangGraph/LangChain · Azure OpenAI · Amazon Bedrock · Qdrant/Milvus · PostgreSQL · Celery/RabbitMQ/Redis',
   },
   {
     index: '02',
@@ -82,7 +86,7 @@ export const capabilityDomains = [
       'Leakage-aware evaluation, reproducible data artifacts, selection controls, lifecycle/risk state, and reconciliation',
       'Earlier equity, crypto, and FX research with ML ensembles, market data, cloud execution, and experiment tracking',
     ],
-    stack: 'Python · Rust · Spark · Iceberg · SageMaker · XGBoost · LightGBM · Arrow/Parquet · Polars · DuckDB · Scikit-learn · NautilusTrader',
+    stack: 'Python · Rust · Spark · Iceberg · AWS Glue · SageMaker · XGBoost · LightGBM · Arrow/Parquet · Polars · DuckDB',
   },
   {
     index: '04',
@@ -416,37 +420,154 @@ export const achievements = [
 
 export const skillGroups = [
   {
-    title: 'Applied AI / LLM / agents',
-    items: ['LLM/RAG/agents', 'LangGraph/LangChain', 'tool/model routing', 'memory/context', 'grounded generation', 'guardrails', 'human-review boundaries', 'evaluation'],
+    "title": "AI systems & evaluation",
+    "items": [
+      "Python",
+      "FastAPI",
+      "LangGraph/LangChain",
+      "Azure OpenAI",
+      "Amazon Bedrock",
+      "RAG",
+      "Qdrant",
+      "Milvus",
+      "pgvector",
+      "OpenSearch",
+      "tool/state contracts",
+      "retrieval and answer evaluation"
+    ]
   },
   {
-    title: 'Retrieval & knowledge systems',
-    items: ['Qdrant', 'Milvus', 'Pinecone', 'pgvector', 'PostgreSQL', 'embeddings', 'governed ingestion', 'metadata filtering', 'citations', 'provenance'],
+    "title": "Model engineering & inference",
+    "items": [
+      "PyTorch",
+      "TensorFlow",
+      "Hugging Face Transformers",
+      "fine-tuning / LoRA",
+      "quantization",
+      "local model serving",
+      "ONNX Runtime",
+      "TensorRT",
+      "CUDA"
+    ]
   },
   {
-    title: 'Voice / real-time AI',
-    items: ['Azure Speech', 'multilingual ASR', 'Vietnamese ASR/TTS', 'speech evaluation', 'WebSockets/SSE', 'AsyncIO', 'background processing'],
+    "title": "Vision, speech & real-time media",
+    "items": [
+      "OpenCV",
+      "YOLO",
+      "ALPR",
+      "tracking",
+      "Jetson",
+      "RTSP/HLS",
+      "FFmpeg",
+      "Azure Speech",
+      "multilingual ASR/TTS",
+      "WebSockets/SSE",
+      "WebRTC"
+    ]
   },
   {
-    title: 'Computer vision / video / edge',
-    items: ['PyTorch', 'TensorFlow', 'OpenCV', 'YOLO', 'Detectron2', 'ALPR', 'tracking', 'TensorRT', 'ONNX Runtime', 'CUDA', 'Jetson', 'RGB-D', 'RTSP/HLS', 'FFmpeg'],
+    "title": "Data engineering & MLOps",
+    "items": [
+      "SQL",
+      "Spark",
+      "Iceberg",
+      "AWS Glue",
+      "SageMaker",
+      "S3",
+      "Arrow/Parquet",
+      "Polars",
+      "DuckDB",
+      "point-in-time features",
+      "offline/online parity",
+      "model monitoring"
+    ]
   },
   {
-    title: 'Quantitative ML & research data',
-    items: ['Rust', 'Python', 'point-in-time data', 'Arrow/Parquet', 'Polars', 'DuckDB', 'LightGBM', 'CatBoost', 'XGBoost', 'Scikit-learn', 'SciPy', 'Statsmodels', 'Optuna', 'NautilusTrader'],
+    "title": "Quantitative ML & research",
+    "items": [
+      "Rust",
+      "Python",
+      "LightGBM",
+      "XGBoost",
+      "CatBoost",
+      "Scikit-learn",
+      "SciPy",
+      "Statsmodels",
+      "Optuna",
+      "time-aware evaluation",
+      "reproducible replay"
+    ]
   },
   {
-    title: 'Backend & distributed systems',
-    items: ['Python', 'FastAPI', 'REST/SSE', 'WebSockets', 'Celery', 'RabbitMQ', 'Redis', 'PostgreSQL', 'SQLite', 'MongoDB', 'MinIO/S3', 'retries', 'idempotency', 'durable state'],
+    "title": "Backend, product & integration",
+    "items": [
+      "TypeScript/JavaScript",
+      "React",
+      "Next.js",
+      "Electron",
+      "Node.js",
+      "Rust",
+      "FastAPI",
+      "PostgreSQL",
+      "SQLite",
+      "Redis",
+      "Celery/RabbitMQ",
+      "OpenAPI",
+      "Playwright"
+    ]
   },
   {
-    title: 'Product, cloud & delivery',
-    items: ['Next.js', 'React', 'TypeScript/JavaScript', 'Open edX', 'Playwright', 'Docker', 'Kubernetes', 'Linux', 'systemd', 'Nginx', 'AWS', 'Azure'],
+    "title": "Platform & operational engineering",
+    "items": [
+      "Linux",
+      "Docker/Compose",
+      "AWS",
+      "Azure",
+      "Kubernetes/AKS",
+      "Terraform",
+      "Helm",
+      "GitHub Actions",
+      "observability",
+      "idempotency",
+      "recovery"
+    ]
   },
   {
-    title: 'Languages',
-    items: ['English — professional working proficiency', 'Vietnamese — native'],
+    "title": "Agent-assisted software engineering",
+    "items": [
+      "Claude Code",
+      "OpenAI Codex",
+      "Devin",
+      "Gemini Antigravity",
+      "MCP/tool integration",
+      "task decomposition",
+      "isolated changes",
+      "independent review",
+      "revision-bound tests"
+    ]
   },
+  {
+    "title": "Additional hands-on data platforms",
+    "items": [
+      "Kafka",
+      "Flink",
+      "dbt",
+      "Dagster",
+      "Delta Lake",
+      "Databricks",
+      "Snowflake",
+      "BigQuery",
+      "Azure Data Factory"
+    ]
+  },
+  {
+    "title": "Languages",
+    "items": [
+      "English (professional working proficiency)",
+      "Vietnamese (native)"
+    ]
+  }
 ];
 
 export const education = [
