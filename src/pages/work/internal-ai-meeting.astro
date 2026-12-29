@@ -13,11 +13,12 @@ const jsonLd = [
     '@type': 'CreativeWork',
     '@id': `${canonical}#case-study`,
     url: canonical,
-    name: 'Internal AI Meeting Tool | Sang Truong',
-    description: 'An EPIC TECHNOLOGY internal meeting assistant for international product sales and technical presales, covering speech context, grounded answers, sales notes and customer follow-up.',
+    name: 'AI Sales Tool | Sang Truong',
+    description: 'An EPIC TECHNOLOGY AI sales enablement system combining sales documents, live customer context, grounded responses and structured deal intelligence.',
     author: { '@id': personId(root) },
     isPartOf: { '@id': websiteId(root) },
     inLanguage: 'en',
+    dateModified: '2026-12-29',
   },
 ];
 const workflow = [
@@ -34,8 +35,8 @@ const decisions = [
 ];
 ---
 <BaseLayout
-  title="Internal AI Meeting Tool | Sales & Technical Presales | Sang Truong"
-  description="How I built an EPIC TECHNOLOGY internal AI meeting tool for international product and technical presales: live speech, selected reference retrieval, on-demand answers and structured sales follow-ups."
+  title="AI Sales Tool | Sales & Technical Presales | Sang Truong"
+  description="How I built EPIC TECHNOLOGY’s AI Sales Tool: real-time customer context, sales-document retrieval, objection handling, pitch support and structured deal intelligence."
   pageType="article"
   jsonLd={jsonLd}
 >
@@ -43,8 +44,8 @@ const decisions = [
     <a class="back-link" href={withBase('/#work')}>← Selected systems</a>
     <header class="case-hero">
       <p class="eyebrow">EPIC TECHNOLOGY · Applied AI · Sales Enablement</p>
-      <h1>Technical answers for the person in the customer meeting.</h1>
-      <p class="case-lede">I built an Internal AI Meeting Tool at EPIC for international product sales and technical presales. It helps colleagues who do not know every engineering detail respond to customer questions using live meeting context and selected product references, then turn the conversation into actionable sales notes and follow-up drafts.</p>
+      <h1>AI Sales Tool</h1>
+      <p class="case-lede">I built an AI Sales Tool at EPIC for international sales teams. It combines sales documents and live customer context to elevate product pitches, answer technical objections, identify buying signals and relevant upsell opportunities, and support closing deals.</p>
       <div class="case-meta">
         <div><span>My role</span><strong>Head of AI · Hands-on Builder</strong></div>
         <div><span>Use case</span><strong>International sales and technical presales</strong></div>
@@ -56,7 +57,7 @@ const decisions = [
       <div><p class="eyebrow">Problem</p><h2>The right answer depends on the right product context.</h2></div>
       <div class="prose">
         <p>A sales colleague may understand the customer's business but lack the implementation detail needed to explain an integration, AI capability or deployment constraint. Context is scattered across meeting audio, product materials and earlier decisions.</p>
-        <p>I designed the tool around that workflow: live speech context, relevant reference retrieval, on-demand technical explanation and a structured handoff after the meeting. The goal is better-informed human responses, not autonomous selling.</p>
+        <p>I designed the tool around that workflow: live speech context, relevant reference retrieval, on-demand technical explanation and a structured handoff after the meeting. The goal is to help salespeople deliver stronger pitches, address objections and recognize relevant opportunities while retaining control of customer commitments.</p>
       </div>
     </section>
 
@@ -73,11 +74,11 @@ const decisions = [
     </section>
 
     <section class="case-section section-rule split">
-      <div><p class="eyebrow">What I implemented</p><h2>Desktop, speech, retrieval and meeting state.</h2></div>
+      <div><p class="eyebrow">What I implemented</p><h2>Real-time speech, retrieval and response orchestration.</h2></div>
       <div class="prose">
-        <p>The engineering covers a desktop interaction layer, live microphone and system-audio transcription, user-selected role and answer depth, retrieval from selected reference documents, multi-turn meeting context, and streaming answer assistance.</p>
-        <p>After the conversation, the workflow produces structured discovery notes, objections, buying signals, decisions, action owners, MEDDIC-style summaries, CRM-ready text and customer follow-up drafts. I worked across the TypeScript/Electron application, AI orchestration, persistence and evaluation paths.</p>
-        <p>The tool supports a human sales conversation rather than making commercial commitments. CRM-ready summaries are copyable notes, not automatic updates to a customer database; email drafts are reviewed before sending.</p>
+        <p>The engineering covers an Electron/TypeScript desktop application, microphone and system-audio transcription, sales-document retrieval, semantic interpretation of customer questions, multi-turn context continuity and streamed response generation. Request identity and cancellation handle revised speech, changing topics and overlapping requests.</p>
+        <p>After the conversation, the workflow produces structured discovery notes, objections, buying signals, decisions, action owners, MEDDIC-style summaries, CRM-ready text and customer follow-up drafts. I worked across the desktop application, AI orchestration, persistence and evaluation paths, separating structural checks from evaluation of actual model outputs.</p>
+        <p>These are product capabilities and business objectives, not measured conversion or revenue uplift. The salesperson owns customer commitments. CRM-ready summaries are copyable notes, not automatic updates to a customer database; email drafts are reviewed before sending.</p>
       </div>
     </section>
 
