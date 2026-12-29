@@ -3,7 +3,7 @@ export const profile = {
   title: 'Senior AI Engineer · Applied AI Systems',
   eyebrow: 'AI Systems · Computer Vision · Quantitative ML · Research',
   intro:
-    'I lead AI engineering at EPIC TECHNOLOGY and manage five direct reports while staying hands-on across architecture, code, model and data pipelines, evaluation, and production delivery. My work includes credit-risk ML on AWS, hospital decision support, production video, edge inspection, education AI and real-time speech applications. Previously I built core enterprise agent orchestration at FPT Software. I also conduct quantitative research and develop agent-assisted engineering workflows independently.',
+    'I lead AI engineering at EPIC TECHNOLOGY and manage five direct reports while staying hands-on across architecture, code, model and data pipelines, evaluation, and production delivery. My work includes credit-risk ML on AWS, hospital decision support, production video, edge inspection, education AI and real-time AI sales enablement. Previously I built core enterprise agent orchestration at FPT Software. I also conduct quantitative research and coordinate an independent AI agent coding factory.',
   email: 'tqsang97@gmail.com',
   github: 'https://github.com/sangtrx',
   linkedin: 'https://linkedin.com/in/tqsang',
@@ -44,7 +44,7 @@ export const ownership = [
     detail: 'Preserve causality, provenance, reproducibility, and experimental assumptions while turning research into usable systems.',
   },
   {
-    title: 'Technical leadership & agent-assisted delivery',
+    title: 'Technical leadership & AI agent coding factory',
     detail: 'Define acceptance criteria, delegate bounded implementation and review, isolate conflicting changes, and verify the exact revision and real behavior before release. Keep engineering accountability with the owner, not the agent.',
   },
 ];
@@ -58,7 +58,7 @@ export const capabilityDomains = [
     evidence: [
       'Clinical decision support with governed knowledge, citations, deterministic application authority, and explicit human/production boundaries',
       'Designed and implemented core LangGraph orchestration for a multi-tenant enterprise assistant: tenant-scoped retrieval, tools, state and failure handling',
-      'Built an internal sales/presales meeting assistant with live speech context, project-document retrieval, answer suggestions and structured follow-up material',
+      'Built a real-time AI Sales Tool with sales-document retrieval, live customer context, objection handling and structured sales follow-ups',
       'Multilingual speech and real-time interaction across API, worker, and browser-facing paths',
     ],
     stack: 'Python · FastAPI · LangGraph/LangChain · Azure OpenAI · Amazon Bedrock · Qdrant/Milvus · PostgreSQL · Celery/RabbitMQ/Redis',
@@ -166,14 +166,14 @@ export const projects = [
   {
     slug: 'internal-ai-meeting',
     index: '05',
-    title: 'Internal AI Meeting Tool',
+    title: 'AI Sales Tool',
     kicker: 'EPIC TECHNOLOGY · International Sales & Technical Presales',
     summary:
-      'Built a desktop meeting assistant for international product and technical conversations, combining live speech context, project-document retrieval, user-triggered answer suggestions, sales notes and follow-up drafts. The workflow helps colleagues without deep product expertise handle technical customer questions.',
+      'Built a real-time AI Sales Tool for international sales teams. It combines sales documents and live customer context to elevate pitches, address product and technical objections, surface buying signals and relevant upsell opportunities, and support closing deals.',
     role: 'Head of AI · Hands-on Builder · EPIC TECHNOLOGY',
     year: '2025 - Present',
-    status: 'EPIC internal use · implemented sales and meeting workflows',
-    proof: ['Live speech and relevant sources', 'User-controlled answers', 'Structured sales follow-ups'],
+    status: 'EPIC internal sales enablement',
+    proof: ['Sales-document grounding', 'Real-time context and response lifecycle', 'Deal intelligence and follow-ups'],
     tags: ['Sales Enablement', 'Speech AI', 'RAG', 'Electron', 'TypeScript'],
     href: '/work/internal-ai-meeting',
     accent: 'blue',
@@ -257,10 +257,10 @@ export const systemPortfolio = [
   },
   {
     period: '2025 — Present',
-    title: 'Internal AI Meeting Tool',
+    title: 'AI Sales Tool',
     owner: 'EPIC TECHNOLOGY · Head of AI / Hands-on Builder',
     summary:
-      'Built for international product sales and technical presales: live microphone/system-audio context, selected product-reference retrieval, role-aware answer suggestions, structured discovery notes, CRM-ready summaries and customer follow-up drafts. Designed to support colleagues without deep technical expertise.',
+      'Built for international sales: streaming speech, sales-document retrieval, context continuity, request cancellation and grounded answer assistance for product pitches, objections and relevant upsell opportunities. Structured deal notes and follow-up drafts support closing.',
     signal: 'Internal sales enablement · speech / RAG',
     href: '/work/internal-ai-meeting',
   },
@@ -312,7 +312,7 @@ export const experience = [
       'Led point-in-time Open Banking/CDR and Spark/Iceberg features, XGBoost/LightGBM risk challengers and SageMaker scoring for an Australian lender; corrected leakage and offline/online skew before rollout.',
       'Designed and deployed hospital clinical AI with deterministic prescription rules, Qdrant retrieval and grounded physician answers.',
       'Implemented the core software for production multi-camera video intelligence and deployed YOLO inspection on one manufacturing line; built teacher-reviewed Open edX AI.',
-      'Built the Internal AI Meeting Tool for international sales and technical presales, combining live speech, project-grounded answers, CRM-ready call notes and prospect follow-up drafts.',
+      'Built the AI Sales Tool for international sales teams, combining live customer context, sales-document RAG, streaming responses and structured deal intelligence to support pitches, objections, upselling and follow-ups.',
       'Led a five-person engineering/QA reporting team while remaining hands-on across backend, AI models, evaluation, deployment and recovery.',
     ],
   },
@@ -534,17 +534,21 @@ export const skillGroups = [
     ]
   },
   {
-    "title": "Agent-assisted software engineering",
+    "title": "AI agent coding factory",
     "items": [
       "Claude Code",
       "OpenAI Codex",
       "Devin",
       "Gemini Antigravity",
+      "Hermes",
+      "Orca",
+      "T3 Code",
       "MCP/tool integration",
       "task decomposition",
       "isolated changes",
       "independent review",
-      "revision-bound tests"
+      "revision-bound tests",
+      "actual model-output evaluation"
     ]
   },
   {

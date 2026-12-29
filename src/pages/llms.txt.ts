@@ -22,7 +22,7 @@ Canonical human-readable HTML pages are the authoritative public content. The po
 ## Cross-cutting engineering practice
 - Model engineering: fine-tuning and LoRA, quantization, local inference and model serving; production project scope is described in the case studies.
 - Data and platform engineering: Spark/Iceberg, AWS Glue/SageMaker, typed APIs, persistent state, TypeScript/React, containerized deployment and recovery. Broader hands-on practice includes Kubernetes/AKS, Terraform, streaming and lakehouse tools; not a claim of production ownership across every platform.
-- Independent agent-assisted software engineering: task decomposition, bounded delegation, isolated changes, independent review, exact-revision tests and real model-output evaluation.
+- Independent AI agent coding factory: task decomposition, bounded delegation, isolated changes, independent review, exact-revision tests and real model-output evaluation.
 
 ## Current profile
 - Head of Artificial Intelligence at EPIC TECHNOLOGY — Jun 2025 to Present.
@@ -40,7 +40,7 @@ Canonical human-readable HTML pages are the authoritative public content. The po
 - [Credit-risk ML case study](${url('/work/credit-risk')}) — anonymized EPIC Open Banking/Spark/Iceberg/SageMaker platform, leakage/skew investigations and lender-governed rollout.
 - [Curren case study](${url('/work/curren')}) — deliberately abstracted quantitative research/runtime/public-verification boundary.
 - [Production video intelligence](${url('/work/epic-video')}) — EPIC physical-world AI, media qualification, temporal events, evidence, and bounded recovery.
-- [Internal AI Meeting Tool](${url('/work/internal-ai-meeting')}) — EPIC meeting and sales-assistance workflow with live speech, document-grounded responses, CRM-ready notes and follow-up drafts.
+- [AI Sales Tool](${url('/work/internal-ai-meeting')}) — EPIC real-time sales enablement with sales-document retrieval, customer context, pitch and objection support, and structured deal follow-ups.
 - [Enterprise conversational AI](${url('/work/enterprise-agents')}) — FPT team system and personal prompt/graph/tool contributions.
 - [Interview and voice AI](${url('/work/interview-voice')}) — separate FPT speech-enabled interview and asynchronous conversation workflows.
 
@@ -49,7 +49,7 @@ Canonical human-readable HTML pages are the authoritative public content. The po
 - Hospital Clinical AI & Decision Support — EPIC TECHNOLOGY.
 - Production Multi-Camera Video Intelligence — EPIC TECHNOLOGY.
 - Manufacturing Fastener Visual Inspection — EPIC TECHNOLOGY; deployed on one Japanese customer production line.
-- Internal AI Meeting Tool — EPIC TECHNOLOGY; built for international sales and technical presales, with live speech context, selected reference retrieval, user-triggered answer assistance and customer follow-up material. Internal acceptance is owner-reported; no claimed sales conversion metrics or CRM API integration.
+- AI Sales Tool — EPIC TECHNOLOGY; built for international sales teams with streaming customer context, sales-document retrieval, grounded response assistance, buying-signal and upsell support, and prospect follow-ups. Internal acceptance is owner-reported; no claimed sales conversion metrics or CRM API integration.
 - AI-Powered Open edX Platform — EPIC TECHNOLOGY.
 - AI4U Enterprise Conversational Agent — FPT Software; designed and implemented core LangGraph orchestration, including tenant-aware retrieval, tools and failure handling.
 - Interview and Voice AI workflows — separate FPT Software team project family; no unverified speech metrics or full-stack personal ownership.
