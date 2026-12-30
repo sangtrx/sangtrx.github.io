@@ -1,75 +1,55 @@
-# sangtrx.github.io
+# Engineering & Research Portfolio
 
-Public proof-of-work portfolio for **Sang Truong** — **Senior AI Engineer · Applied AI Systems**.
+Source for [sangtruong.me](https://sangtruong.me), the public portfolio of **Sang Truong**, Senior AI Engineer.
 
-**Canonical site:** https://sangtruong.me/
+Built with **Astro, TypeScript, and static HTML/CSS**. The site presents selected engineering case studies, research, experience, and technical ownership without requiring an account or client-side application runtime.
 
-## What this repository is
+## Selected work
 
-A static, evidence-first portfolio for recruiters, hiring managers, and technical interviewers. It presents four recurring engineering domains:
+| Case study | Focus |
+| --- | --- |
+| [Clinical AI](https://sangtruong.me/work/yhct/) | Retrieval-backed decision support and physician-controlled workflows |
+| [Credit Risk ML](https://sangtruong.me/work/credit-risk/) | Point-in-time features, leakage controls, and production inference |
+| [Video Intelligence](https://sangtruong.me/work/epic-video/) | Real-time media ingestion, detection, temporal events, and recovery |
+| [Enterprise AI Agents](https://sangtruong.me/work/enterprise-agents/) | LangGraph orchestration, retrieval, tools, and safeguards |
+| [AI Sales Tool](https://sangtruong.me/work/internal-ai-meeting/) | Document-grounded assistance for sales conversations |
+| [Curren](https://sangtruong.me/work/curren/) | Quantitative research infrastructure and a public read-only API |
 
-- Applied AI / LLM / Agent Systems
-- Computer Vision / Video / Edge AI
-- Quantitative Research / Trading Systems
-- Research / Multimodal & Temporal ML
+See the [portfolio](https://sangtruong.me/) for experience, publications, and additional projects.
 
-The site is deliberately **high-signal and low-disclosure**. Public pages show system responsibilities, authority boundaries, evidence, failure modes, research discipline, and ownership. They do not publish private project topology, credentials, proprietary data, strategy parameters, operational runbooks, or client-sensitive implementation details.
+These are **public-safe case studies**, not copies of customer production systems. Illustrative material is distinguished from observed work; proprietary datasets, credentials, and infrastructure remain outside this repository.
 
-## Flagship public case studies
+## Run locally
 
-- **Clinical AI & Decision Support** — an EPIC TECHNOLOGY hospital deployment built around prescription checks, retrieval-backed answers, deterministic rules and physician authority.
-- **Credit Risk ML & Decision Infrastructure** — an anonymized EPIC TECHNOLOGY project for an Australian lender, covering point-in-time Open Banking features, leakage and training/serving skew, SageMaker inference and a risk-governed production rollout.
-- **Curren** — an independent quantitative research and systems project, presented around point-in-time evidence, research/evaluation discipline, guarded runtime state, and a sanitized public verification boundary. No guaranteed or validated profitable alpha is claimed.
-- **Production Multi-Camera Video Intelligence** — EPIC TECHNOLOGY; client-safe treatment of heterogeneous media, source identity, temporal events, evidence and recovery, not proprietary topology or invented KPIs.
-- **AI Sales Tool** — EPIC TECHNOLOGY; built for international sales teams to elevate pitches, address objections and surface relevant upsell opportunities using sales documents, live customer context and grounded answers. Internal use is owner-reported, not a claim of company-wide deployment or sales performance.
-- **Enterprise Conversational AI** — FPT Software; personally designed and implemented core LangGraph orchestration while surrounding platform/AKS delivery was team-owned.
-- **Interview & Voice AI Systems** — a separate FPT Software project family spanning browser speech interaction, interview APIs, async conversation/evaluation and bounded ownership.
-
-Broader work includes production multi-camera video intelligence, AI-powered education systems, enterprise conversational AI and speech, industrial/edge computer vision, environmental forecasting, and peer-reviewed multimodal/temporal ML research.
-
-## Public abstraction policy
-
-The portfolio should prove engineering depth without becoming an implementation blueprint. Keep public material at the level of stable capabilities and contracts. Never publish:
-
-- patient, clinician, or private corpus data;
-- credentials, secrets, tokens, or account state;
-- private source/vendor identities where disclosure is unnecessary;
-- internal repository/package topology;
-- hostnames, machine identities, network layout, or runbooks;
-- private model features, strategy parameters, execution controls, or trading databases;
-- transient release identifiers, internal branch names, or operator procedures;
-- unsupported performance, scale, production, or profitability claims.
-
-## Engineering profile
-
-Sang's technical scope includes model training and adaptation, inference, AI agents and evaluation, data engineering and MLOps, real-time media, backend/product development, infrastructure and technical leadership. Independent AI agent coding factory practice combines bounded delegation, isolated changes, independent review, exact-revision verification and actual model-output evaluation. The public case studies distinguish project-specific production ownership from broader hands-on experience.
-
-## Website stack
-
-- Astro static output
-- TypeScript / Astro
-- Plain CSS with Geist
-- Minimal client JavaScript
-- GitHub Pages at the account root, with `sangtruong.me` as the canonical public domain
-
-## Local development
+Requirements: Node.js 24 (see `.node-version`).
 
 ```bash
 npm install
 npm run dev
 ```
 
-Production build:
+To validate the static production build:
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Content authority
+The project uses Astro's static output. Development and production configuration are in `astro.config.mjs`; the canonical site URL is `https://sangtruong.me`.
 
-Public biography, chronology, education, project ownership, and positioning are downstream projections of Sang's current career records. Public pages may compress those facts for presentation, but must not invent stronger validation, deployment, scale, or technology-experience claims.
+## Repository guide
 
-The canonical public positioning is **Senior AI Engineer · Applied AI Systems**. Staff/Principal-level capability should be demonstrated through technical ownership and judgment rather than used as a self-assigned public title.
+- `src/pages/` – route templates and content pages
+- `src/` – styles, components and supporting site code
+- `public/` – public static assets
+- `DESIGN.md` – visual and content conventions
+- `AGENTS.md` – contributor guidance
+- `.github/workflows/` – build and GitHub Pages deployment configuration
 
-Read `AGENTS.md` and `DESIGN.md` before major changes.
+For material changes, verify the build and review the generated pages, links, accessibility and public disclosure boundaries. A successful build does not establish that the live site has been deployed.
+
+## Content and reuse
+
+Case-study claims should remain attributable, technically precise, and proportionate to the evidence available for public disclosure. Employer or client-specific implementation assets are not provided here.
+
+Source availability does not imply a blanket license for third-party text, images, trademarks or proprietary materials.
