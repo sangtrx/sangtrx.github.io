@@ -95,6 +95,36 @@ footer{padding-block:14vw 6vw}footer h2{font-size:10.6vw;margin:14vw 0 9vw}foote
 @media(max-width:365px){.rail>a{display:none}.tools{gap:8px}.tools a:last-child{padding:12px 10px}}
 @media(max-height:500px){nav{top:2vh}.rail{bottom:2vh;padding-top:1vh}.copy{bottom:24%}.kicker{margin-bottom:3vh}.copy h2{font-size:15svh}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.story{height:100svh}}
+.story{height:650svh}.stage{background:#130301}
+.cinema{position:absolute;inset:0;background:#090101;clip-path:circle(0 at 63% 62%);pointer-events:none}
+.cinema canvas{width:100%;height:100%;object-fit:cover}
+.cinema:after{content:"";position:absolute;inset:0;background:linear-gradient(#0009,transparent 18%,transparent 74%,#000b)}
+nav,.rail,.copy{z-index:2}
+.rail{border:0;padding:0}.track{position:absolute;bottom:0;left:0;width:100%;height:4px;background:#fff3;z-index:3}
+.track i{display:block;background:var(--hot);height:100%;transform:scaleX(0);transform-origin:left}
+.stamp{position:absolute;right:var(--edge);top:17%;opacity:0;text-shadow:0 1px 5px #000}
+.watch{display:flex;align-items:center;gap:14px;font-size:16px;font-weight:600}
+.watch span,.poster span{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--paper);color:var(--ink);font-size:14px;transition:transform .35s}
+.watch:hover span,.poster:hover span{transform:scale(1.12)}
+.watch small{font:12px monospace}.dark{margin-top:28px}.dark span{background:var(--ink);color:var(--paper)}
+.start{position:absolute;left:50%;transform:translateX(-50%);padding:14px 0}
+.vertical{border-top:1px solid #18141155;padding-top:6vw}
+.posters{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw;margin:5vw 0 12vw}
+.poster{display:block;width:100%;position:relative;overflow:hidden;background:#260903;aspect-ratio:9/14}
+.poster img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.poster span{position:absolute;bottom:6%;left:8%}
+article h3{font-size:clamp(24px,3vw,64px);margin:.6em 0 .15em}
+article .pair button{padding:13px 0;border-bottom:1px solid}
+#player{padding:0 3vw 2vh;background:#080606}
+#player .flex{height:11dvh;min-height:50px}
+video{width:100%;height:85dvh;object-fit:contain;display:block}
+@media(max-width:760px){
+.tools a:nth-child(3){display:none}.watch{gap:8px;font-size:14px}.watch span{width:44px;height:44px}
+.start{font-size:10px;left:53%}.rail small{display:none}.posters{grid-template-columns:1fr;gap:44px;margin:12vw 0 22vw}
+.vertical{padding-top:10vw}.poster{aspect-ratio:9/13}.story{height:520svh}
+}
+@media(max-width:365px){.start{display:none}}
+@media(prefers-reduced-motion:reduce){.story{height:100svh}.start,.rail .pair,.track{display:none}}
 </style>
 </head>
 <body>
@@ -102,32 +132,32 @@ footer{padding-block:14vw 6vw}footer h2{font-size:10.6vw;margin:14vw 0 9vw}foote
 <section class="story" id="top" aria-label="Red Obsession">
 <div class="stage">
 <div class="photo"><img src="pepper.webp" fetchpriority="high" alt="Giọt tương lơ lửng trên đường cong của quả ớt đỏ"></div>
-<div class="photo"><img src="wave.webp" alt="Dải tương đỏ uốn thành sóng"></div>
-<div class="photo"><img src="crunch.webp" alt="Tương ớt phủ lên vỏ gà giòn"></div>
 <div class="veil"></div>
+<div class="cinema"><canvas width="768" height="432" aria-label="Phim Red Obsession theo nhịp cuộn"></canvas></div>
 <nav>
 <a class="brand" href="#top"><svg viewBox="0 0 44 38" aria-hidden="true"><path d="M42 1H20C10 1 5 8 3 16h14c1-3 3-5 7-5h13zM2 37h22c10 0 15-7 17-15H27c-1 3-3 5-7 5H7zM15 24l5-10h10l-5 10z"/></svg>Sang Studio</a>
-<div class="tools"><a href="#work">Dự án</a><a href="#studio">Studio</a><a href="#contact">Liên hệ &nbsp;↗</a></div>
+<div class="tools"><a href="#work">Dự án</a><a href="#films">Phim</a><a href="#studio">Studio</a><a href="#contact">Liên hệ &nbsp;↗</a></div>
 </nav>
 <div class="copy first"><div class="kicker micro"><i class="dot"></i>CHIN-SU &nbsp; / &nbsp; Concept độc lập</div><h1>Red <em>Obsession</em></h1></div>
-<div class="copy"><div class="kicker micro"><i class="dot"></i>Red Obsession &nbsp; / &nbsp; CHIN-SU</div><h2>Một dải <em>đỏ.</em></h2></div>
-<div class="copy"><div class="kicker micro"><i class="dot"></i>Red Obsession &nbsp; / &nbsp; CHIN-SU</div><h2>Chạm vào<br><em>vị giòn.</em></h2></div>
 <div class="rail">
-<div class="pair micro"><span id="count">01</span><span class="meter"><i></i></span>03<span id="name">Trái ớt</span></div>
-<a class="micro under" href="#work">Xem dự án &nbsp; ↓</a>
-<div class="pair"><button class="circle prev" aria-label="Cảnh trước"><svg viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></svg></button><button class="circle next" aria-label="Cảnh sau"><svg viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button></div>
-</div></div></section>
+<button class="watch" data-film="red"><span>▶</span> Xem phim <small>00:20</small></button>
+<button class="micro start">Cuộn để xem ↓</button>
+<div class="pair"><button class="circle back" aria-label="Cảnh trước">←</button><button class="circle forward" aria-label="Cảnh sau">→</button></div>
+</div>
+<div class="track"><i></i></div><div class="stamp micro">01 / 08</div>
+</div></section>
 <section class="article" id="work">
 <div class="grid"><div class="micro">01 &nbsp; / &nbsp; Dự án chọn lọc<br><br>CHIN-SU &nbsp; · &nbsp; 2027</div>
 <div><h2>Có thể nhìn thấy<br><em>vị cay</em> không?</h2>
-<p>Chúng tôi bắt đầu bằng đường cong của trái ớt. Một giọt tương đọng lại, kéo thành dải rồi phủ lên lớp vỏ gà vừa chiên. Trong ba khung hình, màu đỏ đi từ mát lạnh đến nóng giòn.</p>
-<aside>Red Obsession là thử nghiệm hình ảnh độc lập do Sang Studio thực hiện bằng AI, lấy cảm hứng từ tương ớt CHIN-SU. Dự án không do CHIN-SU hay Masan đặt hàng.</aside></div></div>
+<p>Chúng tôi bắt đầu bằng đường cong của trái ớt. Một giọt tương đọng lại, kéo thành dải rồi phủ lên lớp vỏ gà vừa chiên. Trong 20 giây, màu đỏ đi từ mát lạnh đến nóng giòn.</p>
+<button class="watch dark" data-film="red"><span>▶</span> Red Obsession <small>00:20</small></button><aside>Red Obsession là thử nghiệm hình ảnh độc lập do Sang Studio thực hiện bằng AI, lấy cảm hứng từ tương ớt CHIN-SU. Dự án không do CHIN-SU hay Masan đặt hàng.</aside></div></div>
 <div class="gallery">
 <button data-frame="0" aria-label="Phóng to ảnh trái ớt"><span class="frame"><img src="pepper.webp" alt="Trái ớt"></span><span class="micro flex">01 &nbsp; Đường cong <span>↗</span></span></button>
 <button data-frame="1" aria-label="Phóng to ảnh dải tương"><span class="frame"><img src="wave.webp" alt="Dải tương"></span><span class="micro flex">02 &nbsp; Độ sánh <span>↗</span></span></button>
 <button data-frame="2" aria-label="Phóng to ảnh gà giòn"><span class="frame"><img src="crunch.webp" alt="Vỏ gà giòn"></span><span class="micro flex">03 &nbsp; Độ giòn <span>↗</span></span></button>
 </div>
-<section class="grid" id="studio"><div class="micro">02 &nbsp; / &nbsp; Sang Studio<br><br>Việt Nam</div>
+<section class="vertical" id="films"><div class="grid"><div class="micro">02 &nbsp; / &nbsp; Phim dọc<br><br>CHIN-SU &nbsp; · &nbsp; 2027</div><div><h2>Ba cách <em>chấm.</em></h2><p>Một dòng nước tương trên đậu hũ. Một giọt xốt xanh đọng trên tôm. Một lát mực vừa nhấc khỏi chén muối ớt đỏ.</p><aside>Ba phim ý tưởng độc lập của Sang Studio, không do CHIN-SU hay Masan đặt hàng.</aside></div></div>
+<div class="posters"><article><button data-film="soy" class="poster" aria-label="Xem Thời gian đọng vị"><img loading="lazy" alt="" src="films/soy.webp"><span>▶</span></button><h3>Thời gian đọng vị</h3><div class="pair"><button data-film="soy">Phim · 15s</button><button data-film="soy-short">Bản ngắn · 10s</button></div></article><article><button data-film="green" class="poster" aria-label="Xem Chạm xanh"><img loading="lazy" alt="" src="films/green.webp"><span>▶</span></button><h3>Chạm xanh</h3><div class="pair"><button data-film="green">Phim · 9s</button><button data-film="green-short">Bản ngắn · 6s</button></div></article><article><button data-film="fire" class="poster" aria-label="Xem Chấm thêm lửa"><img loading="lazy" alt="" src="films/fire.webp"><span>▶</span></button><h3>Chấm thêm lửa</h3><div class="pair"><button data-film="fire">Phim · 9s</button><button data-film="fire-short">Bản ngắn · 6s</button></div></article></div></section><section class="grid" id="studio"><div class="micro">03 &nbsp; / &nbsp; Sang Studio<br><br>Việt Nam</div>
 <div><h2>Phim quảng cáo<br>& hình ảnh <em>sản phẩm.</em></h2>
 <p>Sang Studio kết hợp chỉ đạo nghệ thuật, AI và kỹ xảo để kể chuyện bằng hình ảnh. Chúng tôi tìm chi tiết khiến người xem nhớ đến sản phẩm, rồi xây cả cảnh phim quanh chi tiết ấy.</p>
 <details><summary>Ý tưởng & chỉ đạo nghệ thuật</summary><p>Từ brief của thương hiệu, chúng tôi phát triển ý tưởng, bảng màu, ánh sáng và storyboard cho từng cảnh.</p></details>
@@ -135,69 +165,121 @@ footer{padding-block:14vw 6vw}footer h2{font-size:10.6vw;margin:14vw 0 9vw}foote
 <details><summary>Hình ảnh chiến dịch</summary><p>Thiết kế hình ảnh chủ đạo, ảnh cận cảnh và bộ ảnh sản phẩm đồng nhất cho website, quảng cáo và kênh bán hàng.</p></details>
 </div></section></section>
 </main>
-<footer id="contact"><div class="micro">03 &nbsp; / &nbsp; Liên hệ</div>
+<footer id="contact"><div class="micro">04 &nbsp; / &nbsp; Liên hệ</div>
 <h2><a href="mailto:tqsang97@gmail.com?subject=Sang%20Studio">Gửi <em>brief</em> cho Sang ↗</a></h2>
 <a class="under" href="mailto:tqsang97@gmail.com">tqsang97@gmail.com</a>
 <div class="flex micro"><span>© Sang Studio 2027</span><a class="under" href="#top">Đầu trang ↑</a></div></footer>
-<dialog aria-label="Ảnh toàn màn hình"><img alt=""><div class="flex"><span class="micro" id="caption"></span><div class="pair"><button class="circle prev" aria-label="Ảnh trước">←</button><button class="circle next" aria-label="Ảnh sau">→</button><button class="circle close" aria-label="Đóng">✕</button></div></div></dialog>
+<dialog id="player" aria-label="Phát phim"><div class="flex"><span class="micro"></span><button class="circle" aria-label="Đóng phim">✕</button></div><video controls playsinline preload="none"></video></dialog>
+<dialog id="photos" aria-label="Ảnh toàn màn hình"><img alt=""><div class="flex"><span class="micro" id="caption"></span><div class="pair"><button class="circle prev" aria-label="Ảnh trước">←</button><button class="circle next" aria-label="Ảnh sau">→</button><button class="circle close" aria-label="Đóng">✕</button></div></div></dialog>
 <script>
 const $=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s));
-const stage=$('.stage'),story=$('.story'),photos=all('.photo'),copies=all('.copy'),names=['Trái ớt','Dải tương','Gà giòn'];
-const reduced=matchMedia('(prefers-reduced-motion:reduce)'), clamp=x=>Math.min(1,Math.max(0,x)),ease=x=>x*x*(3-2*x);
-let t=0,goal=0,x=0,y=0,px=0,py=0,id=0,last=0,active=-1;
-function draw(){
- const still=reduced.matches;
- const a=ease(clamp((t-.24)/.52)), b=ease(clamp((t-1.24)/.52));
- const step=Math.round(t);
- if(active!==step){
-   active=step;$('#count').textContent='0'+(step+1);$('#name').textContent=names[step];
-   copies.forEach((c,i)=>c.setAttribute('aria-hidden',i!==step));
+const stage=$('.stage'),story=$('.story'),c=$('canvas'),ctx=c.getContext('2d',{alpha:false}),cin=$('.cinema');
+const reduced=matchMedia('(prefers-reduced-motion:reduce)'),clamp=x=>Math.min(1,Math.max(0,x));
+const cuts=[0,42,96,120,174,252,318,390],marks=[0,.09,.19,.28,.4,.56,.68,.82,1],frames=[0,0,42,96,138,210,278,353,479];
+let preview=null,sharp=false;
+if(!reduced.matches){
+ const src=new Image();src.src='films/preview.jpg';
+ src.decode().then(()=>{preview=src;paint()}).catch(()=>{})
+}
+const cache=new Map(), loading=new Set(),failed=new Set();
+let wanted=0,lastDraw=-1,dir=1,progress=0,goal=0,raf=0,then=0;
+function paint(){
+ const page=Math.floor(wanted/15),img=cache.get(page);
+ if((img||preview)&&(wanted!==lastDraw||(!sharp&&img))){
+  const cell=wanted%15;
+  sharp=!!img;
+  if(img)ctx.drawImage(img,(cell%5)*768,Math.floor(cell/5)*432,768,432,0,0,768,432);
+  else ctx.drawImage(preview,(wanted%20)*192,Math.floor(wanted/20)*108,192,108,0,0,768,432);
+  lastDraw=wanted;
+  $('.copy').style.opacity=1-clamp(progress/.07);
+  c.style.objectFit=wanted>=318?'contain':'cover';
+  c.style.objectPosition=wanted<96?'57% 50%':'50% 50%';
+  $('.stamp').textContent='0'+cuts.filter(n=>n<=wanted).length+' / 08';
  }
- $('.meter i').style.transform='scaleX('+((t+1)/3)+')';
- photos.forEach((p,i)=>{
-  const v=[1,a,b][i], delta=Math.max(-1,Math.min(1,t-i));
-  if(i)p.style.clipPath=v===1?'none':'circle('+(v*94)+'vmax at '+(i===1?'63% 62%':'49% 50%')+')';
-  p.firstChild.style.transform=still?'none':'translate3d('+px+'px,'+py+'px,0) scale('+(1.035+.27*Math.abs(delta))+')';
-  const opacity=clamp(1-Math.max(0,Math.abs(delta)-.2)*3.25);
-  copies[i].style.opacity=opacity;
-  copies[i].style.transform=still?'none':'translateY('+(-delta*12)+'vh)';
- });
+ cin.style.clipPath=lastDraw<0?'circle(0 at 63% 62%)':progress>=.095?'none':'circle('+(clamp(progress/.095)*98)+'vmax at 63% 62%)';
+}
+function queue(){
+ if(reduced.matches)return;
+ const current=Math.floor(wanted/15);
+ for(const step of [0,dir,-dir,dir*2]){
+  const n=current+step;
+  if(loading.size>=2||n<0||n>31||loading.has(n)||cache.has(n)||failed.has(n))continue;
+  loading.add(n);
+  const img=new Image();
+  img.src='films/reel-'+String(n).padStart(2,'0')+'.webp';
+  img.decode().then(()=>{
+   cache.set(n,img);
+   const here=Math.floor(wanted/15);
+   while(cache.size>5){
+    const far=[...cache.keys()].sort((a,b)=>Math.abs(b-here)-Math.abs(a-here))[0];
+    cache.delete(far);
+   }
+   paint()
+  }).catch(()=>failed.add(n)).finally(()=>{loading.delete(n);queue()})
+ }
+}
+function render(){
+ const p=progress;let n=1;
+ while(n<marks.length-1&&marks[n]<p)n++;
+ const f=(p-marks[n-1])/(marks[n]-marks[n-1]);
+ const next=Math.round(frames[n-1]+f*(frames[n]-frames[n-1]));
+ if(next!==wanted)dir=Math.sign(next-wanted);
+ wanted=next;
+ const intro=clamp(p/.07);
+ $('.copy').style.opacity=lastDraw<0?1:1-intro;
+ $('.copy').style.transform='translateY('+(-intro*12)+'vh)';
+ $('.photo img').style.transform='scale('+(1+intro*.48)+')';
+ $('.track i').style.transform='scaleX('+p+')';
+ $('.stamp').style.opacity=intro;
+ $('.start').textContent=p>.94?'Dự án ↓':p>.06?'Ba cách chấm ↓':'Cuộn để xem ↓';
+ paint();if(!reduced.matches)queue()
 }
 function tick(now){
- id=0;const k=1-Math.exp(-Math.min(65,now-last)/90);last=now;
- t+=(goal-t)*k;px+=(x-px)*k;py+=(y-py)*k;
- if(Math.abs(goal-t)+Math.abs(x-px)+Math.abs(y-py)<.001){t=goal;px=x;py=y}
- else wake();
- draw()
+ raf=0;const k=1-Math.exp(-Math.min(200,now-then)/78);then=now;
+ progress+=(goal-progress)*k;
+ if(Math.abs(goal-progress)<.00009)progress=goal;
+ else raf=requestAnimationFrame(tick);
+ render()
 }
-function wake(){if(!id)id=requestAnimationFrame(tick)}
 function sync(){
- if(reduced.matches){cancelAnimationFrame(id);id=0;t=goal=Math.round(t);draw();return}
- goal=2*clamp(-story.getBoundingClientRect().top/(story.offsetHeight-stage.offsetHeight));wake()
+ if(reduced.matches){cancelAnimationFrame(raf);raf=goal=progress=0;render();return}
+ goal=clamp(-story.getBoundingClientRect().top/(story.offsetHeight-stage.offsetHeight));
+ if(!raf)raf=requestAnimationFrame(tick)
 }
-addEventListener('scroll',sync,{passive:true});addEventListener('resize',sync);reduced.addEventListener('change',sync);
-stage.addEventListener('pointermove',e=>{
- if(e.pointerType!=='mouse'||reduced.matches)return;
- x=(.5-e.clientX/innerWidth)*Math.min(22,innerWidth*.03);y=(.5-e.clientY/innerHeight)*Math.min(18,innerHeight*.03);wake()
-});
+function seek(p){scrollTo(0,Math.round(p*(story.offsetHeight-stage.offsetHeight)))}
 function jump(d){
- const i=(Math.round(goal)+d+3)%3;
- if(reduced.matches){goal=t=i;draw()}
- else scrollTo(0,(story.offsetHeight-stage.offsetHeight)*i/2)
+ const steps=[0,.1,.195,.285,.363,.485,.636,.773,.898,1];
+ const next=d>0?steps.find(x=>x>goal+.002):steps.slice().reverse().find(x=>x<goal-.002);
+ seek(next??(d>0?0:1))
 }
-$('.stage .prev').onclick=()=>jump(-1);$('.stage .next').onclick=()=>jump(1);
-const modal=$('dialog');let frame=0;
+$('.back').onclick=()=>jump(-1);$('.forward').onclick=()=>jump(1);
+$('.start').onclick=()=>progress>.06?$(progress>.94?'#work':'#films').scrollIntoView({behavior:'smooth'}):seek(.19);
+addEventListener('scroll',sync,{passive:true});addEventListener('resize',sync);reduced.addEventListener('change',sync);
+const player=$('#player'),video=$('video'),titles={red:'Red Obsession',soy:'Thời gian đọng vị',green:'Chạm xanh',fire:'Chấm thêm lửa'};
+all('[data-film]').forEach(btn=>btn.onclick=()=>{
+ const key=btn.dataset.film;
+ $('#player span').textContent=titles[key.split('-')[0]]+(key.endsWith('-short')?' · Bản ngắn':'');
+ video.src='films/'+key+'.mp4';
+ if(key==='red'){
+  const t=document.createElement('track');t.kind='captions';t.label='Tiếng Việt';t.srclang='vi';t.src='films/red.vtt';video.append(t)
+ }
+ player.showModal();video.play().catch(()=>{})
+});
+$('#player button').onclick=()=>player.close();
+player.onclose=()=>{video.pause();video.removeAttribute('src');video.replaceChildren();video.load()};
+
+const names=['Trái ớt','Dải tương','Gà giòn'];const modal=$('#photos');let frame=0;
 function show(n){
- frame=(n+3)%3;const img=photos[frame].firstChild;
- $('dialog img').src=img.src;$('dialog img').alt=img.alt;$('#caption').textContent='0'+(frame+1)+' / '+names[frame];
+ frame=(n+3)%3;const img=all(".gallery img")[frame];
+ $('#photos img').src=img.src;$('#photos img').alt=img.alt;$('#caption').textContent='0'+(frame+1)+' / '+names[frame];
  if(!modal.open)modal.showModal()
 }
 all('[data-frame]').forEach(btn=>btn.onclick=()=>show(+btn.dataset.frame));
-$('dialog .prev').onclick=()=>show(frame-1);$('dialog .next').onclick=()=>show(frame+1);$('.close').onclick=()=>modal.close();
+$('#photos .prev').onclick=()=>show(frame-1);$('#photos .next').onclick=()=>show(frame+1);$('.close').onclick=()=>modal.close();
 addEventListener('keydown',e=>{
- if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;
+ if(player.open)return; if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;
  const d=e.key==='ArrowLeft'?-1:1;
- if(modal.open)show(frame+d);else if(stage.getBoundingClientRect().top>=0)jump(d)
+ if(modal.open)show(frame+d);else if(!reduced.matches&&stage.getBoundingClientRect().top>=0)jump(d)
 });
 sync()
 </script>
