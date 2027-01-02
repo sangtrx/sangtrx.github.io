@@ -10,6 +10,7 @@
 <meta property="og:image" content="https://sangtruong.me/agency-portfolio/pepper.webp">
 <meta property="og:title" content="Sang Studio — Red Obsession">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='red'/%3E%3Cpath d='M28 12Q9 5 13 17L25 23Q30 35 11 28' stroke='white' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="pepper.webp" fetchpriority="high">
 <link rel="preload" as="font" href="editorial.woff" type="font/woff" crossorigin>
 <style>
 @font-face{font-family:Editorial;src:url(editorial.woff);font-display:swap;font-style:italic}
@@ -197,6 +198,59 @@ dialog[open]{animation:enter .25s both}
 .rail button:focus-visible{outline-color:white}
 #meter{position:fixed;z-index:15;top:13vh;left:4vw;background:#110b09e6;color:#fff;padding:9px 13px;border-radius:4px;font:12px monospace;pointer-events:none}
 @media(prefers-reduced-motion:reduce){.posters{scroll-snap-type:none}}
+
+@media(prefers-reduced-motion:no-preference){
+.story{height:805svh}
+@media(max-width:760px){.story{height:638svh}}
+}
+.showroom,.set,.display{position:absolute;inset:0}
+.showroom{visibility:hidden;--cx:69%;--cy:45%;--bh:min(69svh,60vw);--floor:calc(var(--cy) + var(--bh)*.45)}
+.showroom.active{visibility:visible}
+.set{background:radial-gradient(ellipse 40% 7% at var(--cx) var(--floor),#ff55298c,transparent),radial-gradient(ellipse 45% 62% at var(--cx) 44%,#f32a0e 0%,#a40902 44%,transparent 100%),linear-gradient(160deg,#190503,#460605 60%,#180403 86%)}
+.vessel{position:absolute;top:var(--cy);left:var(--cx);height:var(--bh);aspect-ratio:1/2;touch-action:pan-y;cursor:grab;transform:translate(-50%,-50%);user-select:none;-webkit-user-select:none}
+.vessel:active{cursor:grabbing}
+.vessel canvas{width:100%;height:100%;display:block}
+.plinth{position:absolute;top:var(--floor);left:var(--cx);width:calc(var(--bh)*.68);height:calc(var(--bh)*.066);transform:translate(-50%,-50%);background:radial-gradient(ellipse,#1a0000 12%,#270000b0 37%,transparent 69%)}
+.plinth:before{content:"";position:absolute;inset:-89% -25%;border-radius:50%;border:1px solid #ffb8926b;mask-image:linear-gradient(#0004,#000)}
+.productcopy{position:absolute;left:6.5%;top:46%;transform:translateY(-50%)}
+.productcopy h2{font-size:min(8.7vw,14svh);line-height:.97;margin-top:.28em}
+.productcopy h2 em{display:inline-block;transform:translate(.16em,.03em);color:#ffd4a5}
+.turntable{position:absolute;top:calc(var(--floor) + 7svh);left:var(--cx);transform:translateX(-50%);display:flex;align-items:center;gap:16px}
+.turntable .circle{width:44px;height:44px}
+.dial{width:150px;text-align:center}
+.reset{width:100%;font-size:13px;padding:12px 0;white-space:nowrap}
+.reset output{display:inline-block;width:34px;font-variant-numeric:tabular-nums}
+.ticks{height:6px;background:repeating-linear-gradient(90deg,#fff7 0 1px,transparent 1px 6px);position:relative}
+.ticks i{position:absolute;left:50%;width:2px;height:12px;top:-3px;background:#fff}
+.stage.product .stamp,.stage.product .endtitle,.stage.product .endnote{visibility:hidden}
+.stage.product .start{display:none}
+.stage.product .rail{pointer-events:none}
+.stage.product .rail button{pointer-events:auto}
+@media(max-aspect-ratio: 9/10){
+.showroom{--cx:50%;--cy:53%;--bh:min(50svh,84vw)}
+.productcopy{top:14%;left:0;text-align:center;transform:none;width:100%}
+.productcopy .micro{font-size:10px}
+.productcopy h2{font-size:min(10vw,5.8svh);margin-top:.23em}
+.productcopy h2 br{display:none}
+.productcopy h2 em{margin-left:.12em;transform:none}
+.turntable{top:calc(var(--floor) + 5.2svh)}
+.stage.product .rail{bottom:2svh}
+}
+@media(max-height:560px) and (orientation:portrait){.showroom{--bh:39svh}.productcopy{top:16%}.turntable{top:77%}.stage.product .rail{visibility:hidden}}
+@media(max-height:560px) and (orientation:landscape){
+.showroom{--bh:63svh;--cy:48%;--cx:72%}.productcopy{top:42%}
+.turntable{left:23%;top:70%;gap:10px}.dial{width:118px}
+.stage.product .rail{bottom:1svh}.stage.product .rail .watch{visibility:hidden}
+}
+@media(prefers-reduced-motion:reduce){
+.showroom{position:relative;height:100svh;visibility:visible}
+}
+
+
+.showroom.active .set,.showroom.active .display,.showroom.active .vessel{will-change:transform,opacity}
+.stage.product .photo,.stage.product .veil{visibility:hidden}
+.stage.product .set{background-color:#190302}
+.vessel canvas{pointer-events:none}
 </style>
 </head>
 <body>
@@ -213,6 +267,22 @@ dialog[open]{animation:enter .25s both}
 <div class="copy first"><div class="kicker micro"><i class="dot"></i>CHIN-SU &nbsp; / &nbsp; Concept độc lập</div><h1>Red <em>Obsession</em></h1></div>
 <div class="cue" aria-hidden="true"><div><span>01 &nbsp; / &nbsp; Trái ớt</span>Đọng lại.</div><div><span>02 &nbsp; / &nbsp; Dòng tương</span>Chảy tràn.</div><div><span>03 &nbsp; / &nbsp; Lớp vỏ</span>Giòn tan.</div></div>
 <div class="endtitle" aria-hidden="true">Red Obsession</div><div class="endnote micro">CHIN-SU &nbsp; / &nbsp; Phim ý tưởng &nbsp; · &nbsp; 20 giây</div>
+<section class="showroom" aria-label="Xoay chai tương ớt" inert>
+ <div class="set"></div>
+ <div class="display">
+  <div class="productcopy"><div class="micro">CHIN-SU &nbsp; / &nbsp; Tương ớt 500 g</div>
+  <h2>Một chấm.<br><em>Bừng vị.</em></h2></div>
+  <div class="plinth"></div>
+  <div class="turntable">
+    <button class="circle turnleft" aria-label="Xoay trái">←</button>
+    <div class="dial"><button class="reset" aria-label="Đặt lại góc chính diện">Kéo để xoay &nbsp; <output>0°</output></button><div class="ticks"><i></i></div></div>
+    <button class="circle turnright" aria-label="Xoay phải">→</button>
+  </div>
+ </div>
+ <div class="vessel" role="slider" aria-label="Góc xoay chai, tính bằng độ" aria-valuemin="-48" aria-valuemax="48" aria-valuenow="0" tabindex="0">
+  <canvas width="400" height="800"></canvas>
+ </div>
+</section>
 <div class="rail">
 <button class="watch" data-film="red"><span>▶</span> Xem phim <small>00:20</small></button>
 <button class="micro start">Cuộn để xem ↓</button>
@@ -224,11 +294,11 @@ dialog[open]{animation:enter .25s both}
 <div class="grid"><div class="micro">01 &nbsp; / &nbsp; Dự án chọn lọc<br><br>CHIN-SU &nbsp; · &nbsp; 2027</div>
 <div><h2>Có thể nhìn thấy<br><em>vị cay</em> không?</h2>
 <p>Chúng tôi bắt đầu bằng đường cong của trái ớt. Một giọt tương đọng lại, kéo thành dải rồi phủ lên lớp vỏ gà vừa chiên. Trong 20 giây, màu đỏ đi từ mát lạnh đến nóng giòn.</p>
-<button class="watch dark" data-film="red"><span>▶</span> Red Obsession <small>00:20</small></button><aside>Red Obsession là thử nghiệm hình ảnh độc lập do Sang Studio thực hiện bằng AI, lấy cảm hứng từ tương ớt CHIN-SU. Dự án không do CHIN-SU hay Masan đặt hàng.</aside></div></div>
+<button class="watch dark" data-film="red"><span>▶</span> Red Obsession <small>00:20</small></button><button class="show-button under" style="margin-top:12px">Xoay chai CHIN-SU ↗</button><aside>Red Obsession là thử nghiệm hình ảnh độc lập do Sang Studio thực hiện bằng AI, lấy cảm hứng từ tương ớt CHIN-SU. Dự án không do CHIN-SU hay Masan đặt hàng.</aside></div></div>
 <div class="gallery">
 <button data-frame="0" aria-label="Phóng to ảnh trái ớt"><span class="frame"><img src="pepper.webp" alt="Trái ớt"></span><span class="micro flex">01 &nbsp; Đường cong <span>↗</span></span></button>
-<button data-frame="1" aria-label="Phóng to ảnh dải tương"><span class="frame"><img src="wave.webp" alt="Dải tương"></span><span class="micro flex">02 &nbsp; Độ sánh <span>↗</span></span></button>
-<button data-frame="2" aria-label="Phóng to ảnh gà giòn"><span class="frame"><img src="crunch.webp" alt="Vỏ gà giòn"></span><span class="micro flex">03 &nbsp; Độ giòn <span>↗</span></span></button>
+<button data-frame="1" aria-label="Phóng to ảnh dải tương"><span class="frame"><img loading="lazy" decoding="async" src="wave.webp" alt="Dải tương"></span><span class="micro flex">02 &nbsp; Độ sánh <span>↗</span></span></button>
+<button data-frame="2" aria-label="Phóng to ảnh gà giòn"><span class="frame"><img loading="lazy" decoding="async" src="crunch.webp" alt="Vỏ gà giòn"></span><span class="micro flex">03 &nbsp; Độ giòn <span>↗</span></span></button>
 </div>
 <section class="vertical" id="films"><div class="grid"><div class="micro">02 &nbsp; / &nbsp; Phim dọc<br><br>CHIN-SU &nbsp; · &nbsp; 2027</div><div><h2>Ba cách <em>chấm.</em></h2><p>Một dòng nước tương trên đậu hũ. Một giọt xốt xanh đọng trên tôm. Một lát mực vừa nhấc khỏi chén muối ớt đỏ.</p><aside>Ba phim ý tưởng độc lập của Sang Studio, không do CHIN-SU hay Masan đặt hàng.</aside></div></div>
 <div class="posters" role="region" aria-label="Ba phim dọc" tabindex="0"><article><button data-film="soy" class="poster" aria-label="Xem Thời gian đọng vị"><img loading="lazy" alt="" src="films/soy.webp"><span>▶</span></button><h3>Thời gian đọng vị</h3><div class="pair"><button data-film="soy">Phim · 15s</button><button aria-label="Thời gian đọng vị, 10 giây" data-film="soy-short">Bản ngắn · 10s</button></div></article><article><button data-film="green" class="poster" aria-label="Xem Chạm xanh"><img loading="lazy" alt="" src="films/green.webp"><span>▶</span></button><h3>Chạm xanh</h3><div class="pair"><button data-film="green">Phim · 9s</button><button aria-label="Chạm xanh, 6 giây" data-film="green-short">Bản ngắn · 6s</button></div></article><article><button data-film="fire" class="poster" aria-label="Xem Chấm thêm lửa"><img loading="lazy" alt="" src="films/fire.webp"><span>▶</span></button><h3>Chấm thêm lửa</h3><div class="pair"><button data-film="fire">Phim · 9s</button><button aria-label="Chấm thêm lửa, 6 giây" data-film="fire-short">Bản ngắn · 6s</button></div></article></div></section><section class="grid" id="studio"><div class="micro">03 &nbsp; / &nbsp; Sang Studio<br><br>Việt Nam</div>
@@ -319,8 +389,108 @@ function queue(){
  }
 }
 let previous=-1;
+const room=$('.showroom'),vessel=$('.vessel'),readout=$('.reset output'),pointer=$('.ticks i'),set=$('.set'),display=$('.display');
+let surface=$('.vessel canvas'),spin,pose=0,manual=0,lastAngle=999,ready=false,booting=false,entered=false,azimuth=0,drag=null;
+const limit=a=>Math.min(48,Math.max(-48,a));
+function redraw(){
+ if(!ready)return;
+ const a=Math.round(limit(manual+azimuth));
+ if(a===lastAngle)return;
+ spin(a);lastAngle=a;pointer.style.left=(50+a*50/48)+'%';
+ readout.value=a+'°';vessel.setAttribute('aria-valuenow',a)
+}
+async function loadView(url){
+ const pic=new Image();pic.src='product/'+url;await pic.decode();return pic
+}
+async function fallback(){
+ const img=await loadView('views.webp');
+ const node=document.createElement('canvas');node.width=224;node.height=448;
+ surface.replaceWith(node);surface=node;
+ const ctx=node.getContext('2d');
+ spin=angle=>{
+  const n=Math.round((angle+48)/2);
+  ctx.clearRect(0,0,224,448);
+  ctx.drawImage(img,n%7*224,Math.floor(n/7)*448,224,448,0,0,224,448)
+ };
+ room.dataset.mode='views';
+}
+async function init3D(){
+ if(booting)return;
+ booting=true;
+ try{
+  const [{buildBottle},img]=await Promise.all([import('./product/bottle.js'),loadView('front.webp')]);
+  spin=buildBottle(surface,img);
+  if(!spin)throw Error('No WebGL');
+  room.dataset.mode='webgl';
+  surface.addEventListener('webglcontextlost',async e=>{
+   e.preventDefault();ready=false;
+   try{await fallback();ready=true;lastAngle=999;redraw()}catch{room.hidden=true}
+  },{once:true})
+ }catch{
+  try{await fallback()}catch{room.hidden=true;return}
+ }
+ ready=true;redraw();reveal(phase)
+}
+let phase=0,dx=0,dy=0,startScale=1;
+function measure(){
+ const w=stage.clientWidth,h=stage.clientHeight,fh=Math.min(h,w*9/16);
+ const box=room.getBoundingClientRect();
+ if(!box.height)return;
+ dx=w*.5+fh*16/9*.21-vessel.offsetLeft;
+ dy=h*.5+fh*.02-vessel.offsetTop;
+ startScale=.75*fh/Math.max(1,vessel.offsetHeight)
+}
+function reveal(p){
+ phase=p;
+ if(!ready||room.hidden)return;
+ if(!p&&!entered)return;
+ entered=p>0;
+ room.classList.toggle('active',entered);stage.classList.toggle('product',p>.22&&!reduced.matches);
+ if(room.inert!==(p<.86))room.inert=p<.86;
+ const t=p*p*(3-2*p),left=1-t;
+ set.style.opacity=clamp(t*2.7);
+ cin.style.visibility=p>.5?'hidden':'';
+ if(!p)cin.style.removeProperty('visibility');
+ display.style.opacity=clamp((t-.28)/.56);
+ display.style.transform='translateY('+(left*36)+'px)';
+ vessel.style.opacity=clamp(p*9);
+ vessel.style.transform='translate(-50%,-50%) translate3d('+(dx*left)+'px,'+(dy*left)+'px,0) scale('+(startScale*left+t)+')';
+ azimuth=-40*Math.sin(Math.PI*t);
+ if(p<.1)manual=0;
+ redraw()
+}
+let redrawId=0;
+function moveTo(n){
+ manual=limit(n);
+ if(!redrawId)redrawId=requestAnimationFrame(()=>{redrawId=0;redraw()})
+}
+vessel.onpointerdown=e=>{
+ if(!e.isPrimary||e.button!==0)return;
+ vessel.setPointerCapture(e.pointerId);drag=[e.clientX,manual,Math.max(120,vessel.offsetWidth)]
+};
+vessel.onpointermove=e=>{
+ if(drag&&e.isPrimary)moveTo(drag[1]+(e.clientX-drag[0])*100/drag[2])
+};
+vessel.onlostpointercapture=()=>drag=null;
+vessel.onkeydown=e=>{
+ const a={ArrowLeft:manual-6,ArrowRight:manual+6,Home:-48,End:48,ArrowUp:manual+6,ArrowDown:manual-6}[e.key];
+ if(a!=null){e.preventDefault();e.stopPropagation();moveTo(a)}
+};
+$('.turnleft').onclick=()=>moveTo(manual-16);
+$('.turnright').onclick=()=>moveTo(manual+16);
+$('.reset').onclick=()=>moveTo(0);
+function adaptRoom(){
+ if(reduced.matches){story.after(room);init3D();reveal(1)}
+ else{stage.insertBefore(room,$('.rail'));reveal(0)}
+ measure()
+}
+adaptRoom();reduced.addEventListener('change',adaptRoom);
+
+
 function render(){
- const p=progress;let n=1;
+ if(progress>.16)init3D();
+ if(!reduced.matches)reveal(clamp((progress-.78)/.175));
+ const p=clamp(progress/.78);let n=1;
  while(n<marks.length-1&&marks[n]<p)n++;
  const f=(p-marks[n-1])/(marks[n]-marks[n-1]);
  const next=Math.round(frames[n-1]+f*(frames[n]-frames[n-1]));
@@ -335,8 +505,8 @@ function render(){
   cin.style.clipPath=p>=.095?'none':'circle('+(p*1030)+'vmax at 63% 62%)';
  }
  previous=p;
- line.style.transform='scaleX('+p+')';
- const label=p>.94?'Dự án ↓':p>.06?'Phim dọc ↓':'Cuộn để xem ↓';
+ line.style.transform='scaleX('+progress+')';
+ const label=p>.06?'Xoay chai ↓':'Cuộn để xem ↓';
  if(cta.textContent!==label)cta.textContent=label;
  paint();queue()
 }
@@ -354,17 +524,25 @@ function sync(){
  goal=target;
  if(!raf)raf=requestAnimationFrame(tick)
 }
-function resize(){range=Math.max(1,story.offsetHeight-stage.offsetHeight);sync()}
+function resize(){measure();range=Math.max(1,story.offsetHeight-stage.offsetHeight);sync()}
 resize();
 
+function showBottle(){
+ init3D();
+ if(reduced.matches)room.scrollIntoView();
+ else seek(1)
+}
+if(location.hash==='#chai')requestAnimationFrame(showBottle);
+addEventListener('hashchange',()=>{if(location.hash==='#chai')showBottle()});
 function seek(p){scrollTo(0,Math.round(p*(story.offsetHeight-stage.offsetHeight)))}
 function jump(d){
- const steps=[0,.1,.195,.285,.363,.485,.636,.773,.898,1];
+ const steps=[0,.1,.195,.285,.363,.485,.636,.773,.898,1].map(x=>x*.78).concat(1);
  const next=d>0?steps.find(x=>x>goal+.002):steps.slice().reverse().find(x=>x<goal-.002);
  seek(next??(d>0?0:1))
 }
 $('.back').onclick=()=>jump(-1);$('.forward').onclick=()=>jump(1);
-$('.start').onclick=()=>progress>.06?$(progress>.94?'#work':'#films').scrollIntoView({behavior:'smooth'}):seek(.19);
+$('.start').onclick=()=>progress>.0468?showBottle():seek(.1482);
+$('.show-button').onclick=showBottle;
 addEventListener('scroll',sync,{passive:true});addEventListener('resize',resize);reduced.addEventListener('change',resize);
 const player=$('#player'),video=$('video'),titles={red:'Red Obsession',soy:'Thời gian đọng vị',green:'Chạm xanh',fire:'Chấm thêm lửa'};
 all('[data-film]').forEach(btn=>btn.onclick=()=>{
@@ -388,7 +566,7 @@ function show(n){
 all('[data-frame]').forEach(btn=>btn.onclick=()=>show(+btn.dataset.frame));
 $('#photos .prev').onclick=()=>show(frame-1);$('#photos .next').onclick=()=>show(frame+1);$('.close').onclick=()=>modal.close();
 addEventListener('keydown',e=>{
- if(player.open)return; if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;
+ if(player.open||room.contains(e.target))return; if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;
  const d=e.key==='ArrowLeft'?-1:1;
  if(modal.open)show(frame+d);else if(!reduced.matches&&stage.getBoundingClientRect().top>=0)jump(d)
 });
