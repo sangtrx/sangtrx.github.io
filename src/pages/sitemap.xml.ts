@@ -4,6 +4,7 @@ import { withBase } from '../lib/paths';
 export const prerender = true;
 
 const routes = [
+  { path: '/agency-portfolio/', lastmod: '2027-01-02' },
   { path: '/', lastmod: '2026-12-29' },
   { path: '/about', lastmod: '2026-12-29' },
   { path: '/resume', lastmod: '2026-12-29' },

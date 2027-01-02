@@ -34,6 +34,7 @@ Canonical human-readable HTML pages are the authoritative public content. The po
 ## Canonical pages
 - [Portfolio](${url('/')}) — positioning, technical depth, flagship systems, broader work, career, research, and contact.
 - [About](${url('/about')}) — operating model, engineering principles, technical stack, research trajectory, education, and publications.
+- [Sang Studio](${url("/agency-portfolio/")}) — Independent creative studio portfolio and AI visual studies.
 - [Résumé](${url('/resume')}) — public chronology and evidence.
 - [Clinical AI architecture — Vietnamese](${url('/yhct')}) — detailed, public-safe Vietnamese explainer covering authority, deterministic clinical logic, evidence, data governance, failure semantics, multi-turn resilience, and release boundaries.
 - [Clinical AI case study](${url('/work/yhct')}) — hospital clinical-AI engineering and clinical authority.
